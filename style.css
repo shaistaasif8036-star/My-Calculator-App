@@ -1,0 +1,150 @@
+/* =================================
+   MODERN MOBILE CALCULATOR
+   PURPLE AND GREEN THEME
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4b168c, #180c36);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+/* CALCULATOR BODY */
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    background: #21143d;
+    padding: 25px 20px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    border: 2px solid #7041a5;
+}
+
+/* HEADING */
+
+.calculator h2 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+/* DISPLAY SCREEN */
+
+#display {
+    width: 100%;
+    height: 90px;
+    background: #130d24;
+    border: 2px solid #7041a5;
+    border-radius: 15px;
+    margin-bottom: 22px;
+    padding: 15px;
+    text-align: right;
+    font-size: 36px;
+    font-weight: bold;
+    color: #7cff9b;
+    outline: none;
+}
+
+/* BUTTON GRID */
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* ALL BUTTONS */
+
+.buttons button {
+    height: 65px;
+    border: none;
+    border-radius: 18px;
+    background: #39245c;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* BUTTON HOVER */
+
+.buttons button:hover {
+    background: #594080;
+    transform: translateY(-3px);
+}
+
+/* BUTTON CLICK */
+
+.buttons button:active {
+    transform: scale(0.94);
+}
+
+/* OPERATOR BUTTONS */
+
+.buttons button:nth-child(3),
+.buttons button:nth-child(4),
+.buttons button:nth-child(8),
+.buttons button:nth-child(12) {
+    background: #7041a5;
+    color: white;
+}
+
+/* GREEN EQUAL BUTTON */
+
+.buttons button:nth-child(16) {
+    background: #32d875;
+    color: #10251a;
+}
+
+/* AC AND DELETE */
+
+.buttons button:nth-child(1),
+.buttons button:nth-child(2) {
+    background: #45c878;
+    color: #10251a;
+}
+
+/* ZERO BUTTON */
+
+.buttons .zero {
+    grid-column: span 2;
+}
+
+/* RESPONSIVE MOBILE DESIGN */
+
+@media (max-width: 400px) {
+
+    .calculator {
+        max-width: 340px;
+        padding: 20px 15px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    .buttons button {
+        height: 60px;
+        font-size: 21px;
+    }
+
+    #display {
+        height: 85px;
+        font-size: 32px;
+    }
+}
